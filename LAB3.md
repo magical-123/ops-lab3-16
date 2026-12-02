@@ -517,4 +517,4 @@ sum(changes(process_start_time_seconds{job="instances"}[10m])) > 0
 | Bugbank2 | 任务 A、问题 1、选做 O1 |
 | b-wx-ai | 任务 B、问题 2、选做 O2 |
 | rbhd-sjtu | 任务 C、问题 3、选做 O5 |
-| lab3_m4 | 任务 D、问题 4、选做 O4、O7 |
+| lexa677 | 任务 D、问题 4、选做 O4、O7 |
